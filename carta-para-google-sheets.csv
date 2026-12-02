@@ -1,0 +1,36 @@
+categoria,nombre,descripcion,precio,disponible
+Completos y sándwiches,Completo italiano,"Tomate, palta, mayonesa",3400,si
+Completos y sándwiches,Completo grande,"Tomate, palta, mayonesa, chucrut, americana",,si
+Completos y sándwiches,Chacarero,"Tomate, poroto verde, mayonesa, ají verde",7900,si
+Completos y sándwiches,Churrasco italiano,"Tomate, palta, mayonesa",6000,si
+Completos y sándwiches,Lomo con agregado,"Lomo, tomate, palta, mayonesa",6000,si
+Completos y sándwiches,Ave con agregado,"Tomate, palta, mayonesa",5800,si
+Completos y sándwiches,Ave pimentón,"Pasta de ave, mayonesa, pimentón",3500,si
+Completos y sándwiches,Jamón queso,"Jamón, queso, pan amasado o molde",4500,si
+Completos y sándwiches,Queso caliente,"Pan, queso derretido",4000,si
+Completos y sándwiches,,"Agregados extras: palta, tomate, mayonesa, queso. Puede elegir el pan de su sándwich (amasado o molde).",,
+Shawarma,,Todos incluyen bebida.,,
+Shawarma,Shawarma de ave,"Pollo, tomate, lechuga, salsa ciboulette, salsa de ajo",Mediano 7900 / Grande 8900,si
+Shawarma,Shawarma de carne,"Carne de vacuno, tomate, lechuga, salsa ciboulette, salsa de ajo",Mediano 7900 / Grande 8900,si
+Shawarma,Shawarma mixto,"Carne de vacuno, pollo, tomate, lechuga, salsa ciboulette, salsa de ajo",Mediano 7900 / Grande 8900,si
+Para picar,Salchipapa,"Papas fritas, salchicha",5000,si
+Para picar,Papas fritas,,Mediana 3500 / Grande 5000,si
+Para picar,Pizza trozo,"Jamón, queso, tomate, orégano",3400,si
+Para picar,Tostadas con palta,,2600,si
+Promociones,Completo italiano + té o café,"Tomate, palta, mayonesa",4400,si
+Promociones,Completo italiano + bebida,"Tomate, palta, mayonesa. Bebida de botella 350cc",4800,si
+Promociones,Churrasco italiano + té o café,"Tomate, palta, mayonesa",6500,si
+Promociones,Churrasco italiano + bebida,"Tomate, palta, mayonesa. Bebida de botella 350cc",6800,si
+Promociones,Lomo de cerdo italiano + té o café,"Tomate, palta, mayonesa",6400,si
+Promociones,Lomo italiano + bebida,"Tomate, palta, mayonesa. Bebida de botella 350cc",6700,si
+Promociones,Ave italiana + té o café,"Tomate, palta, mayonesa",6000,si
+Promociones,Ave italiana + bebida,"Tomate, palta, mayonesa. Bebida de botella 350cc",6400,si
+Promociones,Ave pimentón + té o café,"Pasta de ave, mayonesa y pimentón. Solo en pan de molde",4500,si
+Promociones,"Pizza + bebida, té o café","Jamón, queso, tomate, orégano",4800,si
+Bebidas y cafetería,Té,,1600,si
+Bebidas y cafetería,Té con leche,,2400,si
+Bebidas y cafetería,Café,,1600,si
+Bebidas y cafetería,Café con leche,,2500,si
+Bebidas y cafetería,Leche sola,,2200,si
+Bebidas y cafetería,Bebida de botella,350cc,2100,si
+Bebidas y cafetería,Jugos,"Piña, mango, frutilla o frambuesa",2500,si
